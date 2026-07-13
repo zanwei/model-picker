@@ -1,6 +1,6 @@
-# `<model-picker>`
+# Model Gear Selector
 
-A dark, mixing-console-inspired model picker built with native JavaScript, Custom Elements, and Shadow DOM. It has zero runtime dependencies.
+https://github.com/user-attachments/assets/42718194-2f05-42fb-8e1a-b5ef4acbc412
 
 The component combines a three-model matrix (Sol / Terra / Luna), five reasoning-effort levels (Low → Pro), an ULTRA lever, and a compact trigger that reflects the current selection.
 
