@@ -1,4 +1,4 @@
-# Model Gear Selector
+# Model Picker
 
 https://github.com/user-attachments/assets/42718194-2f05-42fb-8e1a-b5ef4acbc412
 
